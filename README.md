@@ -533,13 +533,12 @@ the completed published simulation benchmark.
 
 ### Team ownership and submission status
 
-The final contribution record will list each member's name, GitHub username,
-completed technical work and evidence. Confirm this record before submission.
+The [contribution record](docs/team_contributions.md) lists each member's name,
+GitHub username, completed technical work and evidence.
 
 - **Proposal, November 30, 2026.** [Current Word draft](docs/XRD_Size_Strain_Detective_Proposal.docx)
 - **Final, December 14, 2026.** Provide the repository URL and final commit
-  identifier. The recorded 10-minute walkthrough and contribution record are
-  pending. [Walkthrough plan](docs/video_script.md) · [Contribution record](docs/team_contributions.md) · [Course checklist](docs/submission_checklist.md)
+  identifier. The recorded 10-minute walkthrough and contribution record were uploaded. [Walkthrough video](https://drive.google.com/drive/folders/1PEyRVRwPSGRbCQwLwzO7tPgjv4gLgLUi?usp=sharing) · [Walkthrough plan](docs/video_script.md) · [Contribution record](docs/team_contributions.md) · [Course checklist](docs/submission_checklist.md)
 
 AI-use acknowledgment: OpenAI Codex assisted with repository inspection, code,
 numerical experiments, debugging and documentation. Students must critically
