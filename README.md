@@ -541,7 +541,7 @@ GitHub username, completed technical work and evidence.
   identifier. The recorded 10-minute walkthrough and contribution record were uploaded. [Walkthrough video](https://drive.google.com/drive/folders/1PEyRVRwPSGRbCQwLwzO7tPgjv4gLgLUi?usp=sharing) · [Walkthrough plan](docs/video_script.md) · [Contribution record](docs/team_contributions.md) · [Course checklist](docs/submission_checklist.md)
 
 AI-use acknowledgment: OpenAI Codex assisted with repository inspection, code,
-numerical experiments, debugging and documentation. Students must critically
+numerical experiments, debugging and documentation. Claude (Anthropic) assisted with live-app testing, data analysis and the QA report. Students must critically
 verify the physics, references, assumptions and results and be able to explain
 them. No student verification or authorship is implied by AI-generated artifacts.
 
