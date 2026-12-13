@@ -165,3 +165,7 @@ through the live browser upload control. See `example_workflow_status.md` and
 `validation/results/example_workflows.json`. This is not a result for the
 user's unprovided experimental scan. Original Spinel runtime and physics tests
 passed at that stage.
+
+## Independent testing and QA
+
+Independent live-app testing by Van Phong Dong (measured calcite scan, known-answer synthetic test, defect list): [QA report](Testing_QA_Report_XRD_Size_Strain_Detective_VPDong.pdf). Test data: [validation/independent_qa](../validation/independent_qa/).
