@@ -4,9 +4,12 @@
 **USC MASC 534 — Materials Characterization, Fall 2026**  
 [Public GitHub repository](https://github.com/shih4jie/USC-MASC534-FA26-XRD-Size-Strain-Detective)
 
-Proposal contact: **Shih-Chieh Lin**. Final team roster, GitHub usernames and
-actual contributions: **pending confirmation**.  
-The recorded walkthrough link is pending.
+**Team:** Shih-Chieh Lin, Qingshuang Kou, Yijia Wang and Van Phong Dong.
+Actual contributions: [Team contribution record](docs/team_contributions.md).
+
+**Live app:** [xrd-size-strain-detective.streamlit.app](https://xrd-size-strain-detective.streamlit.app/)
+
+**Walkthrough video:** [MASC 534 – XRD Size–Strain Detective Walkthrough Video](https://drive.google.com/drive/folders/1PEyRVRwPSGRbCQwLwzO7tPgjv4gLgLUi?usp=sharing)
 
 [10-minute walkthrough plan](docs/video_script.md) · [Full narration and screen cues](output/XRD_Size_Strain_Detective_Demo_Script.md) · [Screen-synced recording script (PDF)](output/pdf/XRD_Size_Strain_Detective_Final_Demo_Script.pdf)
 
@@ -38,17 +41,17 @@ weights belong to the published LPA-NN work [1,2]; we claim no novel architectur
 
 Constructive interference of radiation scattered from lattice planes gives
 
-$$
-2d\sin\theta=n\lambda. \tag{1}
-$$
+```math
+2d\sin\theta = n\lambda \qquad (1)
+```
 
 Here d is interplanar spacing, θ is half the measured 2θ angle, λ is wavelength
 and n is integer diffraction order. Thus peak positions constrain lattice spacings.
 Finite coherent domains broaden diffraction lines approximately as
 
-$$
-D=\frac{K\lambda}{\beta_D\cos\theta}. \tag{2}
-$$
+```math
+D = \frac{K\lambda}{\beta_D\cos\theta} \qquad (2)
+```
 
 D and λ have the same length unit (nm here). β is **FWHM on the 2θ axis in
 radians**, not θ width or integral breadth. K=0.9 is an explicit illustrative
@@ -65,9 +68,9 @@ measured ceria workflow uses a separate reference-matched Voigt protocol.
 For additive Lorentzian size and strain breadths, the simplified isotropic
 uniform-deformation relation is
 
-$$
-\beta_{sample}\cos\theta=K\lambda/D+4\epsilon\sin\theta. \tag{3}
-$$
+```math
+\beta_{\mathrm{sample}}\cos\theta = \frac{K\lambda}{D} + 4\varepsilon\sin\theta \qquad (3)
+```
 
 The optional Williamson–Hall fit uses ≥3 identified, distinct same-phase
 reflections and rejects invalid intercepts/slopes. ε describes heterogeneous
@@ -463,6 +466,17 @@ The results apply to simulations from this configuration. Validation on
 independently characterized experimental samples is pending.
 [Structure entry](https://www.crystallography.net/cod/9016714.html) ·
 [GSAS-II simulation documentation](https://advancedphotonsource.github.io/GSAS-II-tutorials/Simulation/SimTutorial.htm)
+
+### Independent testing and QA
+
+An independent tester checked the live app with a measured lab Cu Kα calcite scan
+and a synthetic known-answer set. Without Cu Kα₂, the app recovered the true size
+within 1%. When Kα₂ blends into a peak, the fit still passes and the size is
+underestimated by up to 34% (true 100 nm reported as 65.84 nm) with no warning.
+Lab Cu Kα scans should have Kα₂ stripped before upload.
+[QA report](docs/Testing_QA_Report_XRD_Size_Strain_Detective_VPDong.pdf) ·
+[Test data](validation/independent_qa/)
+
 
 ## 5. Discussion: Limitations and Future Improvements
 
