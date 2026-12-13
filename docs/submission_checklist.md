@@ -19,7 +19,7 @@ records.
 | Team names, GitHub usernames and actual contributions | Pending team confirmation. Complete the [contribution record](team_contributions.md) with specific work and evidence. |
 | AI-use acknowledgment | Included in the [README](../README.md#team-ownership-and-submission-status) and [contribution record](team_contributions.md). |
 | 10-minute recorded walkthrough | Pending a recording and reviewer-accessible link. The [walkthrough plan](video_script.md) covers the measured and simulated results. |
-| GitHub repository named `USC-MASC534-FA26-XRD-Size-Strain-Detective` | [GitHub repository](https://github.com/shih4jie/USC-MASC534-FA26-XRD-Size-Strain-Detective) created and set to private. |
+| GitHub repository named `USC-MASC534-FA26-XRD-Size-Strain-Detective` | [GitHub repository](https://github.com/shih4jie/USC-MASC534-FA26-XRD-Size-Strain-Detective) created and set to public. |
 | Instructor access for a private repository | Confirm access for `ys755` if the team uses a private repository, per the prior course PDF review. |
 | Final repository URL and commit identifier by December 14, 2026 | Pending submission through the course channel. Include the repository URL and the exact submitted commit. |
 
